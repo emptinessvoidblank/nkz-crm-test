@@ -1,0 +1,11 @@
+{"event_id":"E001","type":"lead_created","occurred_at":"2026-01-10T10:00:00+03:00","payload":{"source":"vk","source_account":"cabinet-1","external_id":"42","label":"Заявка А"}}
+{"event_id":"E001","type":"lead_created","occurred_at":"2026-01-10T10:00:00+03:00","payload":{"source":"vk","source_account":"cabinet-1","external_id":"42","label":"Заявка А"}}
+{"event_id":"E002","type":"lead_created","occurred_at":"2026-01-10T10:05:00+03:00","payload":{"source":"vk","source_account":"cabinet-2","external_id":"42","label":"Заявка Б"}}
+{"event_id":"E003","type":"lead_created","occurred_at":"2026-01-10T10:10:00+03:00","payload":{"source":"site_form","source_account":"site","external_id":"F1","visit_id":"V1","label":"Форма сайта В"}}
+{"event_id":"E004","type":"booking_created","occurred_at":"2026-01-10T10:20:00+03:00","payload":{"booking_id":"B1","lead":{"source":"vk","source_account":"cabinet-1","external_id":"42"},"domo_nights":2}}
+{"event_id":"E005","type":"payment_received","occurred_at":"2026-01-10T10:30:00+03:00","payload":{"payment_id":"P1","booking_id":"B1","amount":"6000.00","kind":"first_prepayment"}}
+{"event_id":"E005","type":"payment_received","occurred_at":"2026-01-10T10:30:00+03:00","payload":{"payment_id":"P1","booking_id":"B1","amount":"6000.00","kind":"first_prepayment"}}
+{"event_id":"E006","type":"payment_received","occurred_at":"2026-01-10T10:40:00+03:00","payload":{"payment_id":"P2","booking_id":"B1","amount":"4000.00","kind":"additional"}}
+{"event_id":"E007","type":"booking_created","occurred_at":"2026-01-10T10:45:00+03:00","payload":{"booking_id":"B2","lead":{"source":"vk","source_account":"cabinet-2","external_id":"42"},"domo_nights":1}}
+{"event_id":"E008","type":"booking_canceled","occurred_at":"2026-01-10T10:50:00+03:00","payload":{"booking_id":"B2"}}
+{"event_id":"E009","type":"visit_created","occurred_at":"2026-01-10T09:55:00+03:00","payload":{"visit_id":"V1","utm_source":"direct"}}
